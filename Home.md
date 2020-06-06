@@ -28,4 +28,4 @@ To identify opportunities to improve the quality of service we want to provide a
 5. The application MAY require an internet connection to send survey data
 6. The survey data MUST be protected (i.e. by a PIN)
 
-Requirement levels as in [RFC 2119](https://tools.ietf.org/html/rfc2119).
+Requirement levels as defined in [RFC 2119](https://tools.ietf.org/html/rfc2119).
