@@ -33,23 +33,3 @@ To identify opportunities to improve the quality of service we want to provide a
 10. The survey SHOULD be completed within 2 minutes
 
 Requirement levels as defined in [RFC 2119](https://tools.ietf.org/html/rfc2119).
-
-### Survey
-
-- There MUST NOT be more than one question at the time
-- Every question MUST have a submit button
-- It SHOULD be possible to skip questions
-- At the end of the survey, the following data MUST be stored: Answers, date&time, location
-
-#### Zweck
-
-- Erfassung der Qualität des Duscherlebnis
-- Aufdecken von Verbesserungspotenzialen
-
-#### Questions
-
-
-### Solution (sketch / ideas)
-
-- a PWA (Chrome) is installed on an Android Tablet, providing basic offline support
-- 
