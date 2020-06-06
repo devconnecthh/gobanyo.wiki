@@ -27,5 +27,24 @@ To identify opportunities to improve the quality of service we want to provide a
 4. The survey MUST NOT require an internet connection
 5. The application MAY require an internet connection to send survey data
 6. The survey data MUST be protected (i.e. by a PIN)
+7. The survey data SHOULD automatically contain the current location in a human readable format
+8. The location MAY be automatically derived from the current GPS location
+9. The survey content MAY later be changed by an administrator
+10. The survey SHOULD be completed within 2 minutes
 
 Requirement levels as defined in [RFC 2119](https://tools.ietf.org/html/rfc2119).
+
+### Survey
+
+#### Zweck
+
+- Erfassung der Qualität des Duscherlebnis
+- Aufdecken von Verbesserungspotenzialen
+
+#### Questions
+
+
+### Solution (sketch / ideas)
+
+- a PWA (Chrome) is installed on an Android Tablet, providing basic offline support
+- 
